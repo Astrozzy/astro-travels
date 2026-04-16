@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tour Packages — Astro Tours & Travels</title>
+  <meta name="description" content="Explore our handcrafted tour packages. From budget-friendly getaways to luxury escapes — find the perfect trip for you.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="https://www.astrotravels.in/images/logo/logo2.png" onerror="this.src='images/logo.svg'" alt="Astro Tours & Travels" class="logo-img">
+      </a>
+      <div class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="packages.html" class="active">Packages</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Plan My Trip</a>
+      </div>
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header" style="background-image: url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1920&q=80');">
+    <div class="container">
+      <p class="subtitle" style="color:var(--color-accent-light);">Handcrafted Journeys</p>
+      <h1>Tour Packages</h1>
+      <p>Thoughtfully designed experiences with premium stays, expert guides, and authentic cultural immersion.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> Packages
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Overview -->
+  <section>
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="subtitle">What We Offer</p>
+        <h2>Our Travel Services</h2>
+      </div>
+      <div class="grid-4">
+        <div class="value-card fade-in" style="padding:var(--space-lg) var(--space-sm);">
+          <div class="value-icon"><i class="fas fa-plane"></i></div>
+          <h3 style="font-size:1rem;">Flight Bookings</h3>
+          <p style="font-size:0.85rem;">Domestic & international flights at the best prices with customized meal and seating preferences.</p>
+        </div>
+        <div class="value-card fade-in" style="padding:var(--space-lg) var(--space-sm);">
+          <div class="value-icon"><i class="fas fa-hotel"></i></div>
+          <h3 style="font-size:1rem;">Hotel Bookings</h3>
+          <p style="font-size:0.85rem;">Handpicked hotels suited to your budget and style — from boutique stays to five-star resorts.</p>
+        </div>
+        <div class="value-card fade-in" style="padding:var(--space-lg) var(--space-sm);">
+          <div class="value-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3 style="font-size:1rem;">Travel Insurance</h3>
+          <p style="font-size:0.85rem;">Comprehensive travel insurance with our partner providers for worry-free journeys.</p>
+        </div>
+        <div class="value-card fade-in" style="padding:var(--space-lg) var(--space-sm);">
+          <div class="value-icon"><i class="fas fa-music"></i></div>
+          <h3 style="font-size:1rem;">Event Tourism</h3>
+          <p style="font-size:0.85rem;">Festivals, music events, and cultural celebrations — experience destinations at their most vibrant.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Domestic Packages -->
+  <section style="background:var(--color-off-white);">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="subtitle">Explore India</p>
+        <h2>Domestic Tour Packages</h2>
+      </div>
+      <div class="grid-3">
+        <div class="package-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?w=600&q=80" alt="Golden Triangle">
+            <span class="card-tag">Best Seller</span>
+          </div>
+          <div class="package-info">
+            <h3>Golden Triangle Tour</h3>
+            <p>Delhi, Agra & Jaipur — India's iconic heritage circuit with Taj Mahal visit</p>
+            <div class="package-details">
+              <span><i class="far fa-clock"></i> 6 Days</span>
+              <span><i class="far fa-star"></i> 4.9/5</span>
+              <span><i class="fas fa-users"></i> 2-8</span>
+            </div>
+            <div class="package-footer">
+              <span class="card-price">From &#8377;32,000</span>
+              <a href="contact.html" class="btn btn-primary btn-sm">Enquire</a>
+            </div>
+          </div>
+        </div>
+        <div class="package-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?w=600&q=80" alt="Kerala Backwaters">
+            <span class="card-tag">Popular</span>
+          </div>
+          <div class="package-info">
+            <h3>Kerala Backwater Bliss</h3>
+            <p>Houseboat cruises, spice plantations, Munnar tea gardens & Ayurvedic retreats</p>
+            <div class="package-details">
+              <span><i class="far fa-clock"></i> 7 Days</span>
+              <span><i class="far fa-star"></i> 4.8/5</span>
+              <span><i class="fas fa-users"></i> 2-6</span>
+            </div>
+            <div class="package-footer">
+              <span class="card-price">From &#8377;28,000</span>
+              <a href="contact.html" class="btn btn-primary btn-sm">Enquire</a>
+            </div>
+          </div>
+        </div>
+        <div class="package-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Ladakh">
+            <span class="card-tag">Adventure</span>
+          </div>
+          <div class="package-info">
+            <h3>Ladakh Explorer</h3>
+            <p>High passes, Pangong Lake, Nubra Valley & ancient Buddhist monasteries</p>
+            <div class="package-details">
+              <span><i class="far fa-clock"></i> 8 Days</span>
+              <span><i class="far fa-star"></i> 4.9/5</span>
+              <span><i class="fas fa-users"></i> 4-10</span>
+            </div>
+            <div class="package-footer">
+              <span class="card-price">From &#8377;45,000</span>
+              <a href="contact.html" class="btn btn-primary btn-sm">Enquire</a>
+            </div>
+          </div>
+        </div>
+        <div class="package-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600&q=80" alt="Goa">
+            <span class="card-tag">Beach</span>
+          </div>
+          <div class="package-info">
+            <h3>Goa Beach Escape</h3>
+            <p>Sun, sand, Portuguese heritage, water sports & vibrant nightlife</p>
+            <div class="package-details">
+              <span><i class="far fa-clock"></i> 5 Days</span>
+              <span><i class="far fa-star"></i> 4.7/5</span>
+              <span><i class="fas fa-users"></i> 2-12</span>
+            </div>
+            <div class="package-footer">
+              <span class="card-price">From &#8377;18,000</span>
+              <a href="contact.html" class="btn btn-primary btn-sm">Enquire</a>
+            </div>
+          </div>
+        </div>
+        <div class="package-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=600&q=80" alt="Andaman">
+            <span class="card-tag">Islands</span>
+          </div>
+          <div class="package-info">
+            <h3>Andaman Island Getaway</h3>
+            <p>Havelock Island, Radhanagar Beach, scuba diving & historical Cellular Jail</p>
+            <div class="package-details">
+              <span><i class="far fa-clock"></i> 6 Days</span>
+              <span><i class="far fa-star"></i> 4.8/5</span>
+              <span><i class="fas fa-users"></i> 2-8</span>
+            </div>
+            <div class="package-footer">
+              <span class="card-price">From &#8377;35,000</span>
+              <a href="contact.html" class="btn btn-primary btn-sm">Enquire</a>
+            </div>
+          </div>
+        </div>
+        <div class="package-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=600&q=80" alt="Kashmir">
+            <span class="card-tag">Scenic</span>
+          </div>
+          <div class="package-info">
+            <h3>Kashmir Paradise</h3>
+            <p>Dal Lake houseboat, Gulmarg gondola, Pahalgam meadows & Mughal gardens</p>
+            <div class="package-details">
+              <span><i class="far fa-clock"></i> 7 Days</span>
+              <span><i class="far fa-star"></i> 4.9/5</span>
+              <span><i class="fas fa-users"></i> 2-8</span>
+            </div>
+            <div class="package-footer">
+              <span class="card-price">From &#8377;38,000</span>
+              <a href="contact.html" class="btn btn-primary btn-sm">Enquire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- International Packages -->
+  <section>
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="subtitle">Explore the World</p>
+        <h2>International Tour Packages</h2>
+      </div>
+      <div class="grid-3">
+        <div class="package-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?w=600&q=80" alt="Dubai">
+            <span class="card-tag">Luxury</span>
+          </div>
+          <div class="package-info">
+            <h3>Dubai Dazzle</h3>
+            <p>Burj Khalifa, desert safari, Dubai Mall, dhow cruise & Palm Jumeirah</p>
+            <div class="package-details">
+              <span><i class="far fa-clock"></i> 5 Days</span>
+              <span><i class="far fa-star"></i> 4.8/5</span>
+              <span><i class="fas fa-users"></i> 2-10</span>
+            </div>
+            <div class="package-footer">
+              <span class="card-price">From &#8377;65,000</span>
+              <a href="contact.html" class="btn btn-primary btn-sm">Enquire</a>
+            </div>
+          </div>
+        </div>
+        <div class="package-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&q=80" alt="Thailand">
+            <span class="card-tag">Exotic</span>
+          </div>
+          <div class="package-info">
+            <h3>Thailand Explorer</h3>
+            <p>Bangkok temples, Phuket beaches, Chiang Mai culture & Thai cuisine tours</p>
+            <div class="package-details">
+              <span><i class="far fa-clock"></i> 6 Days</span>
+              <span><i class="far fa-star"></i> 4.7/5</span>
+              <span><i class="fas fa-users"></i> 2-10</span>
+            </div>
+            <div class="package-footer">
+              <span class="card-price">From &#8377;55,000</span>
+              <a href="contact.html" class="btn btn-primary btn-sm">Enquire</a>
+            </div>
+          </div>
+        </div>
+        <div class="package-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1503917988258-f87a78e3c995?w=600&q=80" alt="Europe">
+            <span class="card-tag">Premium</span>
+          </div>
+          <div class="package-info">
+            <h3>European Grand Tour</h3>
+            <p>Paris, Switzerland, Rome, Amsterdam — the best of Europe in one epic journey</p>
+            <div class="package-details">
+              <span><i class="far fa-clock"></i> 12 Days</span>
+              <span><i class="far fa-star"></i> 4.9/5</span>
+              <span><i class="fas fa-users"></i> 6-15</span>
+            </div>
+            <div class="package-footer">
+              <span class="card-price">From &#8377;1,85,000</span>
+              <a href="contact.html" class="btn btn-primary btn-sm">Enquire</a>
+            </div>
+          </div>
+        </div>
+        <div class="package-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1513407030348-c983a97b98d8?w=600&q=80" alt="Maldives">
+            <span class="card-tag">Romance</span>
+          </div>
+          <div class="package-info">
+            <h3>Maldives Romance</h3>
+            <p>Overwater villa, snorkeling, sunset dolphin cruise & spa treatments</p>
+            <div class="package-details">
+              <span><i class="far fa-clock"></i> 5 Days</span>
+              <span><i class="far fa-star"></i> 5.0/5</span>
+              <span><i class="fas fa-users"></i> 2</span>
+            </div>
+            <div class="package-footer">
+              <span class="card-price">From &#8377;95,000</span>
+              <a href="contact.html" class="btn btn-primary btn-sm">Enquire</a>
+            </div>
+          </div>
+        </div>
+        <div class="package-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1530841377377-3ff06c0ca713?w=600&q=80" alt="Bali">
+            <span class="card-tag">Tropical</span>
+          </div>
+          <div class="package-info">
+            <h3>Bali Bliss</h3>
+            <p>Rice terraces, temple visits, beach clubs, Ubud monkey forest & volcano trek</p>
+            <div class="package-details">
+              <span><i class="far fa-clock"></i> 6 Days</span>
+              <span><i class="far fa-star"></i> 4.8/5</span>
+              <span><i class="fas fa-users"></i> 2-8</span>
+            </div>
+            <div class="package-footer">
+              <span class="card-price">From &#8377;72,000</span>
+              <a href="contact.html" class="btn btn-primary btn-sm">Enquire</a>
+            </div>
+          </div>
+        </div>
+        <div class="package-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=600&q=80" alt="Australia">
+            <span class="card-tag">Adventure</span>
+          </div>
+          <div class="package-info">
+            <h3>Australia Discovery</h3>
+            <p>Sydney, Great Barrier Reef, Melbourne, Gold Coast & Blue Mountains</p>
+            <div class="package-details">
+              <span><i class="far fa-clock"></i> 10 Days</span>
+              <span><i class="far fa-star"></i> 4.8/5</span>
+              <span><i class="fas fa-users"></i> 4-12</span>
+            </div>
+            <div class="package-footer">
+              <span class="card-price">From &#8377;2,10,000</span>
+              <a href="contact.html" class="btn btn-primary btn-sm">Enquire</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom Trip CTA -->
+  <section class="immersive-section" style="background-image: url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1920&q=80');">
+    <div class="container" style="text-align:center;">
+      <p class="subtitle" style="color:var(--color-accent-light);">Tailored Just for You</p>
+      <h2 style="color:white; margin-bottom:var(--space-md);">Want a Customized Package?</h2>
+      <p style="color:rgba(255,255,255,0.8); max-width:600px; margin:0 auto var(--space-lg); font-size:1.1rem;">
+        Tell us your dream destination, budget, and preferences. We'll craft a personalized itinerary that's uniquely yours.
+      </p>
+      <div class="hero-buttons">
+        <a href="contact.html" class="btn btn-primary btn-lg">Get Custom Quote</a>
+        <a href="tel:+919820677388" class="btn btn-secondary btn-lg"><i class="fas fa-phone"></i> Call Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="https://www.astrotravels.in/images/logo/logo2.png" onerror="this.src='images/logo.svg'" alt="Astro Tours & Travels" class="logo-img">
+          </a>
+          <p>India's premier leisure travel service provider. We offer the best choice of international and domestic travel through tailor-made packages.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/astrotoursandtravels" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/astrotours_travels" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <a href="about.html">About Us</a>
+          <a href="destinations.html">Destinations</a>
+          <a href="packages.html">Tour Packages</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-column">
+          <h4>Services</h4>
+          <a href="packages.html">Customized Tours</a>
+          <a href="packages.html">Flight Bookings</a>
+          <a href="packages.html">Hotel Reservations</a>
+          <a href="packages.html">Travel Insurance</a>
+          <a href="packages.html">Group Tours</a>
+        </div>
+        <div class="footer-column">
+          <h4>Contact</h4>
+          <a href="tel:+919820677388"><i class="fas fa-phone" style="margin-right:6px;"></i> +91 98206 77388</a>
+          <a href="tel:+918779057211"><i class="fas fa-phone" style="margin-right:6px;"></i> +91 87790 57211</a>
+          <a href="mailto:bookings@astrotravels.in"><i class="fas fa-envelope" style="margin-right:6px;"></i> bookings@astrotravels.in</a>
+          <a href="contact.html"><i class="fas fa-map-marker-alt" style="margin-right:6px;"></i> Mumbai, India</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Astro Tours & Travels. All Rights Reserved.</p>
+        <div>
+          <a href="#">Privacy Policy</a> &nbsp;&bull;&nbsp;
+          <a href="#">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/+919820677388" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

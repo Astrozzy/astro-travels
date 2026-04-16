@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astro Tours & Travels — Globally Yours</title>
+  <meta name="description" content="India's premier leisure travel service provider. Customized international & domestic tour packages, flights, hotels, and unforgettable experiences.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="https://www.astrotravels.in/images/logo/logo2.png" onerror="this.src='images/logo.svg'" alt="Astro Tours & Travels" class="logo-img">
+      </a>
+      <div class="nav-menu">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="packages.html">Packages</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Plan My Trip</a>
+      </div>
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" style="margin-top:0;">
+    <div class="hero-bg hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1920&q=80');"></div>
+    <div class="hero-bg hero-slide" style="background-image: url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1920&q=80');"></div>
+    <div class="hero-bg hero-slide" style="background-image: url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1920&q=80');"></div>
+    <div class="hero-content">
+      <p class="subtitle">India's Premier Travel Partner Since 2005</p>
+      <h1>Globally Yours</h1>
+      <p>We craft extraordinary journeys that transform the way you see the world. From the snow-capped Himalayas to sun-kissed beaches, every trip is a masterpiece.</p>
+      <div class="hero-buttons">
+        <a href="packages.html" class="btn btn-primary btn-lg">Explore Packages</a>
+        <a href="contact.html" class="btn btn-secondary btn-lg">Speak to an Expert</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- Stats Bar -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item fade-in">
+          <h3><span class="counter" data-target="150000" data-suffix="+">0</span></h3>
+          <p>Happy Travellers</p>
+        </div>
+        <div class="stat-item fade-in">
+          <h3><span class="counter" data-target="500" data-suffix="+">0</span></h3>
+          <p>Destinations</p>
+        </div>
+        <div class="stat-item fade-in">
+          <h3><span class="counter" data-target="19" data-suffix="">0</span></h3>
+          <p>Years of Excellence</p>
+        </div>
+        <div class="stat-item fade-in">
+          <h3><span class="counter" data-target="98" data-suffix="%">0</span></h3>
+          <p>Client Satisfaction</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Where Do You Want To Go? -->
+  <section class="feature-strip">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="subtitle">Your Journey Begins Here</p>
+        <h2>Where Do You Want to Go?</h2>
+      </div>
+      <div class="feature-tabs fade-in">
+        <button class="feature-tab active" data-target="destinations-popular">Destinations We Love</button>
+        <button class="feature-tab" data-target="destinations-trending">Trending Now</button>
+        <button class="feature-tab" data-target="destinations-international">International</button>
+      </div>
+      <div id="destinations-popular" class="feature-panel grid-3">
+        <a href="destinations.html" class="card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600&q=80" alt="Rajasthan">
+            <div class="card-overlay"></div>
+            <span class="card-tag">Popular</span>
+          </div>
+          <div class="card-body">
+            <h3>Rajasthan</h3>
+            <p>Majestic palaces, golden deserts, and a royal heritage that captivates the soul.</p>
+          </div>
+        </a>
+        <a href="destinations.html" class="card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=600&q=80" alt="Kerala">
+            <div class="card-overlay"></div>
+            <span class="card-tag">Must Visit</span>
+          </div>
+          <div class="card-body">
+            <h3>Kerala</h3>
+            <p>God's Own Country — serene backwaters, lush tea gardens, and Ayurvedic wellness.</p>
+          </div>
+        </a>
+        <a href="destinations.html" class="card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=600&q=80" alt="Kashmir">
+            <div class="card-overlay"></div>
+            <span class="card-tag">Iconic</span>
+          </div>
+          <div class="card-body">
+            <h3>Kashmir</h3>
+            <p>Paradise on Earth — snow-dusted peaks, shimmering lakes, and unforgettable houseboats.</p>
+          </div>
+        </a>
+      </div>
+      <div id="destinations-trending" class="feature-panel grid-3" style="display:none;">
+        <a href="destinations.html" class="card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=600&q=80" alt="Andaman">
+            <div class="card-overlay"></div>
+            <span class="card-tag">Trending</span>
+          </div>
+          <div class="card-body">
+            <h3>Andaman & Nicobar</h3>
+            <p>Crystal-clear waters, pristine beaches, and underwater wonders await.</p>
+          </div>
+        </a>
+        <a href="destinations.html" class="card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?w=600&q=80" alt="Ladakh">
+            <div class="card-overlay"></div>
+            <span class="card-tag">Adventure</span>
+          </div>
+          <div class="card-body">
+            <h3>Ladakh</h3>
+            <p>High-altitude adventure through dramatic landscapes and ancient monasteries.</p>
+          </div>
+        </a>
+        <a href="destinations.html" class="card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600&q=80" alt="Goa">
+            <div class="card-overlay"></div>
+            <span class="card-tag">Hot</span>
+          </div>
+          <div class="card-body">
+            <h3>Goa</h3>
+            <p>Sun, sand, and vibrant nightlife — India's ultimate beach paradise.</p>
+          </div>
+        </a>
+      </div>
+      <div id="destinations-international" class="feature-panel grid-3" style="display:none;">
+        <a href="destinations.html" class="card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1503917988258-f87a78e3c995?w=600&q=80" alt="Europe">
+            <div class="card-overlay"></div>
+            <span class="card-tag">International</span>
+          </div>
+          <div class="card-body">
+            <h3>Europe</h3>
+            <p>Timeless cities, alpine villages, and cultural treasures across the continent.</p>
+          </div>
+        </a>
+        <a href="destinations.html" class="card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&q=80" alt="Southeast Asia">
+            <div class="card-overlay"></div>
+            <span class="card-tag">Exotic</span>
+          </div>
+          <div class="card-body">
+            <h3>Southeast Asia</h3>
+            <p>Temples, tropical islands, and flavors that ignite the senses.</p>
+          </div>
+        </a>
+        <a href="destinations.html" class="card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?w=600&q=80" alt="Dubai">
+            <div class="card-overlay"></div>
+            <span class="card-tag">Luxury</span>
+          </div>
+          <div class="card-body">
+            <h3>Dubai & Middle East</h3>
+            <p>Futuristic skylines, desert safaris, and world-class luxury experiences.</p>
+          </div>
+        </a>
+      </div>
+      <div style="text-align:center; margin-top: var(--space-lg);">
+        <a href="destinations.html" class="btn btn-outline">View All Destinations</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- How Do You Want to Travel? -->
+  <section>
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="subtitle">Ways to Explore with Astro</p>
+        <h2>What Kind of Trip Are You Looking For?</h2>
+      </div>
+      <div class="grid-4">
+        <a href="packages.html" class="card fade-in">
+          <div class="card-image" style="aspect-ratio:1/1;">
+            <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?w=500&q=80" alt="Family Adventures">
+            <div class="card-overlay"></div>
+          </div>
+          <div class="card-body" style="text-align:center;">
+            <h3 style="font-size:1.1rem;">Family Adventures</h3>
+            <p style="font-size:0.85rem;">Memorable experiences for all ages</p>
+          </div>
+        </a>
+        <a href="packages.html" class="card fade-in">
+          <div class="card-image" style="aspect-ratio:1/1;">
+            <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=500&q=80" alt="Group Tours">
+            <div class="card-overlay"></div>
+          </div>
+          <div class="card-body" style="text-align:center;">
+            <h3 style="font-size:1.1rem;">Group Tours</h3>
+            <p style="font-size:0.85rem;">Curated journeys with likeminded travellers</p>
+          </div>
+        </a>
+        <a href="packages.html" class="card fade-in">
+          <div class="card-image" style="aspect-ratio:1/1;">
+            <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=500&q=80" alt="Adventure">
+            <div class="card-overlay"></div>
+          </div>
+          <div class="card-body" style="text-align:center;">
+            <h3 style="font-size:1.1rem;">Adventure Trips</h3>
+            <p style="font-size:0.85rem;">Thrilling experiences at nature's frontiers</p>
+          </div>
+        </a>
+        <a href="packages.html" class="card fade-in">
+          <div class="card-image" style="aspect-ratio:1/1;">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=500&q=80" alt="Luxury">
+            <div class="card-overlay"></div>
+          </div>
+          <div class="card-body" style="text-align:center;">
+            <h3 style="font-size:1.1rem;">Luxury Escapes</h3>
+            <p style="font-size:0.85rem;">Premium stays and exclusive experiences</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote Block -->
+  <section class="quote-block">
+    <div class="container fade-in">
+      <blockquote>"We are not just in the travel business. We are in the business of creating memories that last a lifetime."</blockquote>
+      <cite>— Bhavesh Tanna, Founder</cite>
+    </div>
+  </section>
+
+  <!-- Featured Packages -->
+  <section>
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="subtitle">Handcrafted Experiences</p>
+        <h2>Featured Tour Packages</h2>
+        <p class="section-intro">Each journey is thoughtfully designed with the finest hotels, expert local guides, and authentic cultural experiences.</p>
+      </div>
+      <div class="grid-3">
+        <div class="package-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?w=600&q=80" alt="Golden Triangle">
+            <span class="card-tag">Best Seller</span>
+          </div>
+          <div class="package-info">
+            <h3>Golden Triangle Tour</h3>
+            <p>Delhi, Agra & Jaipur — India's iconic heritage circuit</p>
+            <div class="package-details">
+              <span><i class="far fa-clock"></i> 6 Days</span>
+              <span><i class="far fa-star"></i> 4.9/5</span>
+              <span><i class="fas fa-users"></i> 2-8</span>
+            </div>
+            <div class="package-footer">
+              <span class="card-price">From &#8377;32,000</span>
+              <a href="packages.html" class="btn btn-primary btn-sm">View Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="package-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?w=600&q=80" alt="Kerala Backwaters">
+            <span class="card-tag">Popular</span>
+          </div>
+          <div class="package-info">
+            <h3>Kerala Backwater Bliss</h3>
+            <p>Houseboat cruises, spice plantations & Ayurvedic retreats</p>
+            <div class="package-details">
+              <span><i class="far fa-clock"></i> 7 Days</span>
+              <span><i class="far fa-star"></i> 4.8/5</span>
+              <span><i class="fas fa-users"></i> 2-6</span>
+            </div>
+            <div class="package-footer">
+              <span class="card-price">From &#8377;28,000</span>
+              <a href="packages.html" class="btn btn-primary btn-sm">View Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="package-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Ladakh Adventure">
+            <span class="card-tag">Adventure</span>
+          </div>
+          <div class="package-info">
+            <h3>Ladakh Explorer</h3>
+            <p>High passes, ancient monasteries & Pangong Lake magic</p>
+            <div class="package-details">
+              <span><i class="far fa-clock"></i> 8 Days</span>
+              <span><i class="far fa-star"></i> 4.9/5</span>
+              <span><i class="fas fa-users"></i> 4-10</span>
+            </div>
+            <div class="package-footer">
+              <span class="card-price">From &#8377;45,000</span>
+              <a href="packages.html" class="btn btn-primary btn-sm">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top: var(--space-xl);">
+        <a href="packages.html" class="btn btn-outline">View All Packages</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Immersive CTA -->
+  <section class="immersive-section" style="background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1920&q=80');">
+    <div class="container" style="text-align:center;">
+      <p class="subtitle" style="color:var(--color-accent-light);">Your Dream Vacation Awaits</p>
+      <h2 style="color:white; margin-bottom:var(--space-md);">Ready to Start Your Journey?</h2>
+      <p style="color:rgba(255,255,255,0.8); max-width:600px; margin:0 auto var(--space-lg); font-size:1.1rem;">
+        Our travel experts craft personalized itineraries tailored to your dreams. Tell us where you want to go, and we'll handle the rest.
+      </p>
+      <div class="hero-buttons">
+        <a href="contact.html" class="btn btn-primary btn-lg">Plan My Trip</a>
+        <a href="tel:+919820677388" class="btn btn-secondary btn-lg"><i class="fas fa-phone"></i> Call Us Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Preview -->
+  <section style="background:var(--color-off-white);">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="subtitle">What Our Travellers Say</p>
+        <h2>Stories from Happy Explorers</h2>
+      </div>
+      <div class="grid-3">
+        <div class="testimonial-card fade-in">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"If you want to travel, the first thing that comes to mind is trust. Astro Tours has the best team, superb service, and unbeatable packages."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">DK</div>
+            <div>
+              <h4>Devang Kataria</h4>
+              <span>Verified Traveller</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Everything was just perfect. I really appreciate that they cared about my mom. It was a wonderful and memorable trip."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SP</div>
+            <div>
+              <h4>Shradha Pawar</h4>
+              <span>Verified Traveller</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Highly recommend! Very friendly, honest staff and reasonable rates. Often book my international flights through them."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">DP</div>
+            <div>
+              <h4>Dhaval Parekh</h4>
+              <span>Verified Traveller</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top: var(--space-lg);">
+        <a href="testimonials.html" class="btn btn-outline">Read More Reviews</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Travel With Us -->
+  <section>
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="subtitle">Globally Yours Since 2005</p>
+        <h2>Why Travel with Astro?</h2>
+      </div>
+      <div class="values-grid">
+        <div class="value-card fade-in">
+          <div class="value-icon"><i class="fas fa-handshake"></i></div>
+          <h3>Honest & Ethical</h3>
+          <p>We believe in transparency and honesty in all our dealings. No hidden costs, no surprises.</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-icon"><i class="fas fa-gem"></i></div>
+          <h3>Quality Over Quantity</h3>
+          <p>The finest airlines, premium stays, and exquisite dining — we never compromise on quality.</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-icon"><i class="fas fa-heart"></i></div>
+          <h3>Values Over Volumes</h3>
+          <p>We organize select tours annually, giving each traveller the personal care they deserve.</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-icon"><i class="fas fa-headset"></i></div>
+          <h3>24/7 Support</h3>
+          <p>Our dedicated team is always available, from booking to your safe return home.</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Travel Insurance</h3>
+          <p>Partnered with major insurance providers for secure and worry-free journeys.</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-icon"><i class="fas fa-users"></i></div>
+          <h3>Expert Local Guides</h3>
+          <p>Knowledgeable guides who reveal the hidden gems and stories behind every destination.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter-section">
+    <div class="container fade-in">
+      <p class="subtitle">Stay Inspired</p>
+      <h2>Find Your Next Adventure</h2>
+      <p style="max-width:480px; margin:var(--space-sm) auto;">Join our newsletter for exclusive deals, travel inspiration, and insider tips delivered to your inbox.</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Enter your email address" required>
+        <button type="submit">Subscribe</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="https://www.astrotravels.in/images/logo/logo2.png" onerror="this.src='images/logo.svg'" alt="Astro Tours & Travels" class="logo-img">
+          </a>
+          <p>India's premier leisure travel service provider. We offer the best choice of international and domestic travel through tailor-made packages.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/astrotoursandtravels" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/astrotours_travels" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <a href="about.html">About Us</a>
+          <a href="destinations.html">Destinations</a>
+          <a href="packages.html">Tour Packages</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-column">
+          <h4>Services</h4>
+          <a href="packages.html">Customized Tours</a>
+          <a href="packages.html">Flight Bookings</a>
+          <a href="packages.html">Hotel Reservations</a>
+          <a href="packages.html">Travel Insurance</a>
+          <a href="packages.html">Group Tours</a>
+        </div>
+        <div class="footer-column">
+          <h4>Contact</h4>
+          <a href="tel:+919820677388"><i class="fas fa-phone" style="margin-right:6px;"></i> +91 98206 77388</a>
+          <a href="tel:+918779057211"><i class="fas fa-phone" style="margin-right:6px;"></i> +91 87790 57211</a>
+          <a href="mailto:bookings@astrotravels.in"><i class="fas fa-envelope" style="margin-right:6px;"></i> bookings@astrotravels.in</a>
+          <a href="contact.html"><i class="fas fa-map-marker-alt" style="margin-right:6px;"></i> Mumbai, India</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Astro Tours & Travels. All Rights Reserved.</p>
+        <div>
+          <a href="#">Privacy Policy</a> &nbsp;&bull;&nbsp;
+          <a href="#">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/+919820677388" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/main.js"></script>
+  <style>
+    /* Hero Slideshow */
+    .hero-slide { opacity: 0; transition: opacity 1.5s ease; }
+    .hero-slide.active { opacity: 1; }
+  </style>
+</body>
+</html>

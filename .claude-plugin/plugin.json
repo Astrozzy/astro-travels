@@ -1,0 +1,13 @@
+{
+  "name": "frontend-design",
+  "version": "1.0.0",
+  "description": "Frontend design skill for UI/UX implementation",
+  "authors": [
+    "Prithvi Rajasekaran",
+    "Alexander Bricken"
+  ],
+  "contact": [
+    "prithvi@anthropic.com",
+    "alexander@anthropic.com"
+  ]
+}

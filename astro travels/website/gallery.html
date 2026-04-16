@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Astro Tours & Travels</title>
+  <meta name="description" content="Browse stunning travel photography from our tours across India and the world. Get inspired for your next adventure.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="https://www.astrotravels.in/images/logo/logo2.png" onerror="this.src='images/logo.svg'" alt="Astro Tours & Travels" class="logo-img">
+      </a>
+      <div class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="packages.html">Packages</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Plan My Trip</a>
+      </div>
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header" style="background-image: url('https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1920&q=80');">
+    <div class="container">
+      <p class="subtitle" style="color:var(--color-accent-light);">Visual Inspiration</p>
+      <h1>Travel Gallery</h1>
+      <p>Moments captured from our journeys across the world. Click any image to view full size.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> Gallery
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section>
+    <div class="container-wide">
+      <div class="section-header fade-in">
+        <p class="subtitle">Captured Moments</p>
+        <h2>Incredible India</h2>
+      </div>
+      <div class="gallery-grid fade-in">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=900&q=80" alt="Taj Mahal, Agra">
+          <div class="gallery-caption">
+            <h4>Taj Mahal, Agra</h4>
+            <p>Golden Triangle Tour</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=600&q=80" alt="Kerala Backwaters">
+          <div class="gallery-caption">
+            <h4>Kerala Backwaters</h4>
+            <p>Backwater Bliss</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=600&q=80" alt="Kashmir Valley">
+          <div class="gallery-caption">
+            <h4>Kashmir Valley</h4>
+            <p>Paradise Tour</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?w=600&q=80" alt="Ladakh Monastery">
+          <div class="gallery-caption">
+            <h4>Ladakh</h4>
+            <p>Explorer Adventure</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=600&q=80" alt="Andaman Beach">
+          <div class="gallery-caption">
+            <h4>Andaman Islands</h4>
+            <p>Island Getaway</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- International Gallery -->
+  <section style="background:var(--color-off-white);">
+    <div class="container-wide">
+      <div class="section-header fade-in">
+        <p class="subtitle">Beyond Borders</p>
+        <h2>International Adventures</h2>
+      </div>
+      <div class="gallery-grid fade-in">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?w=900&q=80" alt="Dubai Skyline">
+          <div class="gallery-caption">
+            <h4>Dubai, UAE</h4>
+            <p>Dubai Dazzle Package</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1503917988258-f87a78e3c995?w=600&q=80" alt="Paris, France">
+          <div class="gallery-caption">
+            <h4>Paris, France</h4>
+            <p>European Grand Tour</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1513407030348-c983a97b98d8?w=600&q=80" alt="Maldives">
+          <div class="gallery-caption">
+            <h4>Maldives</h4>
+            <p>Romance Package</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&q=80" alt="Tokyo, Japan">
+          <div class="gallery-caption">
+            <h4>Tokyo, Japan</h4>
+            <p>Japan Discovery</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1530841377377-3ff06c0ca713?w=600&q=80" alt="Bali, Indonesia">
+          <div class="gallery-caption">
+            <h4>Bali, Indonesia</h4>
+            <p>Bali Bliss</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experiences Gallery -->
+  <section>
+    <div class="container-wide">
+      <div class="section-header fade-in">
+        <p class="subtitle">Unforgettable Moments</p>
+        <h2>Travel Experiences</h2>
+      </div>
+      <div class="gallery-grid fade-in">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=900&q=80" alt="Mountain sunrise">
+          <div class="gallery-caption">
+            <h4>Mountain Sunrise</h4>
+            <p>Adventure Tours</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?w=600&q=80" alt="Family travel">
+          <div class="gallery-caption">
+            <h4>Family Moments</h4>
+            <p>Family Adventures</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=600&q=80" alt="Trekking">
+          <div class="gallery-caption">
+            <h4>Mountain Trekking</h4>
+            <p>Adventure Packages</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80" alt="Beach sunset">
+          <div class="gallery-caption">
+            <h4>Beach Sunsets</h4>
+            <p>Beach Holidays</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80" alt="Luxury resort">
+          <div class="gallery-caption">
+            <h4>Luxury Stays</h4>
+            <p>Premium Escapes</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="newsletter-section">
+    <div class="container fade-in">
+      <p class="subtitle">Share Your Moments</p>
+      <h2>Travelled with Astro?</h2>
+      <p style="max-width:480px; margin:var(--space-sm) auto var(--space-md);">Tag us on Instagram with #AstroTravels and your photos could be featured in our gallery.</p>
+      <a href="https://instagram.com/astrotours_travels" class="btn btn-primary btn-lg" target="_blank"><i class="fab fa-instagram"></i> Follow Us</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="https://www.astrotravels.in/images/logo/logo2.png" onerror="this.src='images/logo.svg'" alt="Astro Tours & Travels" class="logo-img">
+          </a>
+          <p>India's premier leisure travel service provider. We offer the best choice of international and domestic travel through tailor-made packages.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/astrotoursandtravels" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/astrotours_travels" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <a href="about.html">About Us</a>
+          <a href="destinations.html">Destinations</a>
+          <a href="packages.html">Tour Packages</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-column">
+          <h4>Services</h4>
+          <a href="packages.html">Customized Tours</a>
+          <a href="packages.html">Flight Bookings</a>
+          <a href="packages.html">Hotel Reservations</a>
+          <a href="packages.html">Travel Insurance</a>
+          <a href="packages.html">Group Tours</a>
+        </div>
+        <div class="footer-column">
+          <h4>Contact</h4>
+          <a href="tel:+919820677388"><i class="fas fa-phone" style="margin-right:6px;"></i> +91 98206 77388</a>
+          <a href="tel:+918779057211"><i class="fas fa-phone" style="margin-right:6px;"></i> +91 87790 57211</a>
+          <a href="mailto:bookings@astrotravels.in"><i class="fas fa-envelope" style="margin-right:6px;"></i> bookings@astrotravels.in</a>
+          <a href="contact.html"><i class="fas fa-map-marker-alt" style="margin-right:6px;"></i> Mumbai, India</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Astro Tours & Travels. All Rights Reserved.</p>
+        <div>
+          <a href="#">Privacy Policy</a> &nbsp;&bull;&nbsp;
+          <a href="#">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/+919820677388" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

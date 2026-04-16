@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Astro Tours & Travels</title>
+  <meta name="description" content="Get in touch with Astro Tours & Travels. Plan your dream trip, request a quote, or reach our travel experts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="https://www.astrotravels.in/images/logo/logo2.png" onerror="this.src='images/logo.svg'" alt="Astro Tours & Travels" class="logo-img">
+      </a>
+      <div class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="packages.html">Packages</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Plan My Trip</a>
+      </div>
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header" style="background-image: url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1920&q=80');">
+    <div class="container">
+      <p class="subtitle" style="color:var(--color-accent-light);">Let's Talk Travel</p>
+      <h1>Contact Us</h1>
+      <p>Ready to plan your dream vacation? Our travel experts are here to help.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> Contact
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section>
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Contact Form -->
+        <div class="fade-in-left">
+          <p class="subtitle">Send Us a Message</p>
+          <h2 style="margin-bottom:var(--space-md);">Plan Your Trip</h2>
+          <p style="margin-bottom:var(--space-lg);">Fill out the form below and our travel experts will get back to you within 24 hours with a personalized itinerary.</p>
+          <div class="contact-form">
+            <form>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName">First Name *</label>
+                  <input type="text" id="firstName" placeholder="Your first name" required>
+                </div>
+                <div class="form-group">
+                  <label for="lastName">Last Name *</label>
+                  <input type="text" id="lastName" placeholder="Your last name" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">Email Address *</label>
+                  <input type="email" id="email" placeholder="your@email.com" required>
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number *</label>
+                  <input type="tel" id="phone" placeholder="+91 XXXXX XXXXX" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="destination">Preferred Destination</label>
+                  <select id="destination">
+                    <option value="">Select a destination</option>
+                    <optgroup label="Domestic">
+                      <option>Rajasthan</option>
+                      <option>Kerala</option>
+                      <option>Kashmir</option>
+                      <option>Goa</option>
+                      <option>Andaman</option>
+                      <option>Ladakh</option>
+                      <option>Himachal Pradesh</option>
+                      <option>Uttarakhand</option>
+                      <option>Sikkim-Darjeeling</option>
+                    </optgroup>
+                    <optgroup label="International">
+                      <option>Dubai</option>
+                      <option>Thailand</option>
+                      <option>Europe</option>
+                      <option>Maldives</option>
+                      <option>Bali</option>
+                      <option>Singapore</option>
+                      <option>Australia</option>
+                      <option>Japan</option>
+                    </optgroup>
+                    <option>Other — Please specify in message</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="travellers">Number of Travellers</label>
+                  <select id="travellers">
+                    <option value="">Select</option>
+                    <option>1-2</option>
+                    <option>3-4</option>
+                    <option>5-8</option>
+                    <option>9-15</option>
+                    <option>15+</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="travelDate">Preferred Travel Date</label>
+                <input type="date" id="travelDate">
+              </div>
+              <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" placeholder="Tell us about your dream trip — budget, preferences, special requirements..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg" style="width:100%; justify-content:center;">Send Enquiry</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="fade-in-right">
+          <p class="subtitle">Get in Touch</p>
+          <h2 style="margin-bottom:var(--space-md);">Contact Information</h2>
+          <p style="margin-bottom:0;">We'd love to hear from you. Reach out through any of the channels below or visit our office in Mumbai.</p>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <h4>Our Office</h4>
+                <p>109, Gaya Building, Office No 24, 3rd Floor,<br>Masjid Bunder Station Road,<br>Masjid Bunder West - 400003,<br>Mumbai, India</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <h4>Phone Numbers</h4>
+                <p>Mr. Bhavesh Tanna (Owner):<br>
+                <a href="tel:+919820677388" style="color:var(--color-accent);">+91 98206 77388</a><br>
+                <a href="tel:+918779057211" style="color:var(--color-accent);">+91 87790 57211</a></p>
+                <p style="margin-top:0.5rem;">Mr. Nitin Tanna (PR Manager):<br>
+                <a href="tel:+919820157754" style="color:var(--color-accent);">+91 98201 57754</a></p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h4>Email</h4>
+                <p><a href="mailto:bookings@astrotravels.in" style="color:var(--color-accent);">bookings@astrotravels.in</a></p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <h4>Working Hours</h4>
+                <p>Monday — Saturday: 10:00 AM — 7:00 PM<br>Sunday: By appointment only</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <h4>WhatsApp</h4>
+                <p><a href="https://wa.me/+919820677388" style="color:var(--color-accent);" target="_blank">Chat with us on WhatsApp</a><br>Quick responses, travel queries, and booking support.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <div style="margin-top:var(--space-lg);">
+            <h4 style="font-size:0.8rem; text-transform:uppercase; letter-spacing:2px; margin-bottom:var(--space-sm);">Follow Us</h4>
+            <div class="footer-social">
+              <a href="https://www.facebook.com/astrotoursandtravels" aria-label="Facebook" style="border-color:var(--color-light-gray); color:var(--color-dark-gray);"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://instagram.com/astrotours_travels" aria-label="Instagram" style="border-color:var(--color-light-gray); color:var(--color-dark-gray);"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Twitter" style="border-color:var(--color-light-gray); color:var(--color-dark-gray);"><i class="fab fa-x-twitter"></i></a>
+              <a href="#" aria-label="YouTube" style="border-color:var(--color-light-gray); color:var(--color-dark-gray);"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section style="padding:0;">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.7126754398397!2d72.83833!3d18.9533!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7ce40e4fbe805%3A0x3be7ce40e4fbe805!2sMasjid%20Bunder%2C%20Mumbai!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin"
+      width="100%" height="400" style="border:0; display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="https://www.astrotravels.in/images/logo/logo2.png" onerror="this.src='images/logo.svg'" alt="Astro Tours & Travels" class="logo-img">
+          </a>
+          <p>India's premier leisure travel service provider. We offer the best choice of international and domestic travel through tailor-made packages.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/astrotoursandtravels" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/astrotours_travels" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <a href="about.html">About Us</a>
+          <a href="destinations.html">Destinations</a>
+          <a href="packages.html">Tour Packages</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-column">
+          <h4>Services</h4>
+          <a href="packages.html">Customized Tours</a>
+          <a href="packages.html">Flight Bookings</a>
+          <a href="packages.html">Hotel Reservations</a>
+          <a href="packages.html">Travel Insurance</a>
+          <a href="packages.html">Group Tours</a>
+        </div>
+        <div class="footer-column">
+          <h4>Contact</h4>
+          <a href="tel:+919820677388"><i class="fas fa-phone" style="margin-right:6px;"></i> +91 98206 77388</a>
+          <a href="tel:+918779057211"><i class="fas fa-phone" style="margin-right:6px;"></i> +91 87790 57211</a>
+          <a href="mailto:bookings@astrotravels.in"><i class="fas fa-envelope" style="margin-right:6px;"></i> bookings@astrotravels.in</a>
+          <a href="contact.html"><i class="fas fa-map-marker-alt" style="margin-right:6px;"></i> Mumbai, India</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Astro Tours & Travels. All Rights Reserved.</p>
+        <div>
+          <a href="#">Privacy Policy</a> &nbsp;&bull;&nbsp;
+          <a href="#">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/+919820677388" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
